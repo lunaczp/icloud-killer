@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/usr/bin/env python3.8
 # _*_ codign:utf8 _*_
 """====================================
 @Author:Sadam·Sadik
